@@ -8,6 +8,14 @@
 <meta name="description" content="A quiet one-tap orbit game for iPhone and Android: 200 levels, created one by one, in 10 moss gardens.">
 <link rel="canonical" href="https://abbasasadov1-coder.github.io/">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon-512.jpg">
+<link rel="apple-touch-icon" href="icon-512.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Naila Orbit: free on iPhone and Android">
+<meta property="og:description" content="A quiet one-tap orbit game for iPhone and Android: 200 levels, created one by one, in 10 moss gardens.">
+<meta property="og:url" content="https://abbasasadov1-coder.github.io/">
+<meta property="og:image" content="https://abbasasadov1-coder.github.io/icon-512.jpg">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
 <header>
@@ -15,10 +23,14 @@
 <nav aria-label="Pages"><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
 </header>
 <main>
-<h1>Naila Orbit</h1>
+<div class="hero"><img src="icon-512.jpg" width="76" height="76" alt="">
+<div><h1>Naila Orbit</h1><p class="free">Free on iPhone and Android</p></div></div>
 <p class="lead">A quiet one-tap orbit game for iPhone and Android: tap once to leap from orbit to orbit, slip past danger by a hair and make the bud bloom.</p>
-<a class="cta" href="https://apps.apple.com/app/id6824633136">View on the App Store</a>
-<a class="cta" href="https://play.google.com/store/apps/details?id=az.abbas.nailasorbit">Get it on Google Play</a>
+<div class="stores"><a class="cta" href="https://apps.apple.com/app/id6824633136">Download on the App Store</a>
+<a class="cta" id="play" href="https://play.google.com/store/apps/details?id=az.abbas.nailasorbit">Get it on Google Play</a>
+</div>
+<script>if (/Android/i.test(navigator.userAgent)) { var p = document.getElementById("play"); p.parentNode.insertBefore(p, p.parentNode.firstChild); }</script>
+<p class="follow">Follow: <a rel="me" href="https://www.youtube.com/@NailaOrbitGame">YouTube</a> · <a rel="me" href="https://www.instagram.com/nailaorbitgame/">Instagram</a> · <a rel="me" href="https://www.tiktok.com/@nailaorbitgame">TikTok</a></p>
 <ul>
 <li>200 levels, created one by one, in 10 moss gardens, with new rules that the last garden brings together</li>
 <li>Near misses shown to the hundredth of a second, in slow motion</li>
